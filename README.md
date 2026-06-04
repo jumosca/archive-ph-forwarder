@@ -23,6 +23,6 @@ A Chrome extension that quickly opens any webpage in archive.ph and automaticall
 
 ## How it works
 
-- The background script listens for icon clicks and opens the current URL via `archive.ph/{url}`
-- The content script runs on archive.ph pages and parses the search results to find the most recent snapshot
-- If archived versions are found, it automatically redirects to the newest one
+- The background script listens for icon clicks and opens the current URL via `archive.ph/newest/{url}`
+- The `newest/` shortcut is handled by archive.today itself, which server-side redirects straight to the most recent archived snapshot
+- The content script remains as a fallback: if you do land on a results list, it parses it and redirects to the newest snapshot
